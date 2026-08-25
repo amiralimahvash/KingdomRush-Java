@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane fx:id="sence" prefHeight="600.0" prefWidth="1000.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.game.view.GameLevelFour">
+   <children>
+      <ImageView fitHeight="600.0" fitWidth="1007.0" layoutX="181.0" layoutY="77.0" pickOnBounds="true" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="-7.0" AnchorPane.topAnchor="0.0">
+         <image>
+            <Image url="@../../../images/lv4.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="backImag" fitHeight="69.0" fitWidth="119.0" layoutX="867.0" layoutY="14.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../images/kr4_map_1pc.png" />
+         </image>
+      </ImageView>
+      <Label fx:id="backBut" alignment="CENTER" layoutX="877.0" layoutY="23.0" onMouseClicked="#goBack" onMouseEntered="#backEN" onMouseExited="#BackEX" prefHeight="38.0" prefWidth="100.0" text="BACK" textFill="WHITE">
+         <font>
+            <Font name="AdobeArabic-Regular" size="33.0" />
+         </font>
+      </Label>
+      <ImageView fitHeight="49.0" fitWidth="326.0" layoutX="13.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../images/kr4_ingame_pc.png" />
+         </image>
+      </ImageView>
+      <Label fx:id="heartL" alignment="CENTER" layoutX="65.0" layoutY="8.0" prefHeight="26.0" prefWidth="30.0" text="122" textFill="WHITE">
+         <font>
+            <Font name="AdobeArabic-Regular" size="22.0" />
+         </font>
+      </Label>
+      <Label fx:id="coinL" alignment="CENTER" layoutX="143.0" layoutY="8.0" prefHeight="26.0" prefWidth="41.0" text="122" textFill="WHITE">
+         <font>
+            <Font name="AdobeArabic-Regular" size="22.0" />
+         </font>
+      </Label>
+      <Label fx:id="dieL" alignment="CENTER" layoutX="259.0" layoutY="8.0" prefHeight="26.0" prefWidth="41.0" text="122" textFill="WHITE">
+         <font>
+            <Font name="AdobeArabic-Regular" size="22.0" />
+         </font>
+      </Label>
+      <ImageView fx:id="j2" fitHeight="57.0" fitWidth="78.0" layoutX="220.0" layoutY="350.0" onMouseClicked="#j2tower" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../images/kr4_level10_pc.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="j3" fitHeight="57.0" fitWidth="78.0" layoutX="331.0" layoutY="258.0" onMouseClicked="#j3tower" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../images/kr4_level10_pc.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="j4" fitHeight="57.0" fitWidth="78.0" layoutX="476.0" layoutY="452.0" onMouseClicked="#j4tower" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../images/kr4_level10_pc.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="j6" fitHeight="57.0" fitWidth="78.0" layoutX="630.0" layoutY="418.0" onMouseClicked="#j6tower" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../images/kr4_level10_pc.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="j8" fitHeight="57.0" fitWidth="78.0" layoutX="640.0" layoutY="289.0" onMouseClicked="#j8tower" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../images/kr4_level10_pc.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="j7" fitHeight="57.0" fitWidth="78.0" layoutX="789.0" layoutY="388.0" onMouseClicked="#j7tower" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../images/kr4_level10_pc.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="j1" fitHeight="57.0" fitWidth="78.0" layoutX="155.0" layoutY="237.0" onMouseClicked="#j1tower" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../images/kr4_level10_pc.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="j5" fitHeight="57.0" fitWidth="78.0" layoutX="489.0" layoutY="320.0" onMouseClicked="#j5tower" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../images/kr4_level10_pc.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="startImage" fitHeight="69.0" fitWidth="119.0" layoutX="867.0" layoutY="505.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../images/kr4_map_1pc.png" />
+         </image>
+      </ImageView>
+      <Label fx:id="startBut1" alignment="CENTER" layoutX="877.0" layoutY="514.0" onMouseClicked="#startGame" onMouseEntered="#startEN" onMouseExited="#startEX" prefHeight="38.0" prefWidth="100.0" text="START" textFill="WHITE">
+         <font>
+            <Font name="AdobeArabic-Regular" size="33.0" />
+         </font>
+      </Label>
+      <Label fx:id="countdownLabel" layoutX="14.0" layoutY="153.0" textFill="RED">
+         <font>
+            <Font name="AdobeArabic-Regular" size="41.0" />
+         </font>
+      </Label>
+      <ImageView fx:id="coinBIMage" fitHeight="84.0" fitWidth="91.0" layoutX="39.0" layoutY="499.0" pickOnBounds="true">
+         <image>
+            <Image url="@../../../images/kr4_map_1pc.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="coinImage" fitHeight="71.0" fitWidth="78.0" layoutX="46.0" layoutY="513.0" onMouseClicked="#dropCoin" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../images/coin-spell-icon.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="healthBImage" fitHeight="84.0" fitWidth="91.0" layoutX="122.0" layoutY="499.0" pickOnBounds="true">
+         <image>
+            <Image url="@../../../images/kr4_map_1pc.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="iceBIMage" fitHeight="84.0" fitWidth="91.0" layoutX="205.0" layoutY="499.0" pickOnBounds="true">
+         <image>
+            <Image url="@../../../images/kr4_map_1pc.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="bombBImage" fitHeight="84.0" fitWidth="91.0" layoutX="288.0" layoutY="499.0" pickOnBounds="true">
+         <image>
+            <Image url="@../../../images/kr4_map_1pc.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="healthImage" fitHeight="57.0" fitWidth="66.0" layoutX="135.0" layoutY="512.0" onMouseClicked="#dropHealth" pickOnBounds="true">
+         <image>
+            <Image url="@../../../images/health-spell-icon.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="iceImage" fitHeight="57.0" fitWidth="78.0" layoutX="212.0" layoutY="513.0" onMouseClicked="#dropIce" pickOnBounds="true">
+         <image>
+            <Image url="@../../../images/freeze-spell-icon.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="bombImage" fitHeight="57.0" fitWidth="66.0" layoutX="304.0" layoutY="513.0" onMouseClicked="#dropBomb" pickOnBounds="true">
+         <image>
+            <Image url="@../../../images/bomb-spell-icon.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="towerB1" fitHeight="84.0" fitWidth="91.0" layoutX="567.0" layoutY="21.0" pickOnBounds="true">
+         <image>
+            <Image url="@../../../images/kr4_map_1pc.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="towerB2" fitHeight="84.0" fitWidth="91.0" layoutX="652.0" layoutY="21.0" pickOnBounds="true">
+         <image>
+            <Image url="@../../../images/kr4_map_1pc.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="towerB3" fitHeight="84.0" fitWidth="91.0" layoutX="613.0" layoutY="99.0" pickOnBounds="true">
+         <image>
+            <Image url="@../../../images/kr4_map_1pc.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="tower1" fitHeight="71.0" fitWidth="78.0" layoutX="574.0" layoutY="28.0" onMouseClicked="#putT1" pickOnBounds="true">
+         <image>
+            <Image url="@../../../images/archer.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="tower2" fitHeight="71.0" fitWidth="78.0" layoutX="658.0" layoutY="28.0" onMouseClicked="#putT2" pickOnBounds="true">
+         <image>
+            <Image url="@../../../images/artillery.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="towe3" fitHeight="65.0" fitWidth="78.0" layoutX="620.0" layoutY="109.0" onMouseClicked="#putT3" pickOnBounds="true">
+         <image>
+            <Image url="@../../../images/mage.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="towerB4" fitHeight="84.0" fitWidth="91.0" layoutX="698.0" layoutY="99.0" pickOnBounds="true">
+         <image>
+            <Image url="@../../../images/kr4_map_1pc.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="tower4" fitHeight="71.0" fitWidth="78.0" layoutX="705.0" layoutY="106.0" onMouseClicked="#putT4" pickOnBounds="true">
+         <image>
+            <Image url="@../../../images/barracks.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="updeteTB" fitHeight="84.0" fitWidth="91.0" layoutX="729.0" layoutY="174.0" pickOnBounds="true">
+         <image>
+            <Image url="@../../../images/kr4_map_1pc.png" />
+         </image>
+      </ImageView>
+      <Label fx:id="updeteT" alignment="CENTER" layoutX="739.0" layoutY="188.0" onMouseClicked="#updateTower" prefHeight="55.0" prefWidth="70.0" text="UPDATE" textFill="WHITE">
+         <font>
+            <Font name="AdobeArabic-Regular" size="24.0" />
+         </font>
+      </Label>
+      <ImageView fitHeight="47.0" fitWidth="158.0" layoutX="331.0" layoutY="-5.0" pickOnBounds="true">
+         <image>
+            <Image url="@../../../images/kr4_level_end_screen_heroic_pc.png" />
+         </image>
+      </ImageView>
+      <Label fx:id="waveLabal" alignment="CENTER" layoutX="350.0" layoutY="1.0" prefHeight="36.0" prefWidth="119.0" text="WAVE 0/4" textFill="WHITE">
+         <font>
+            <Font name="AdobeArabic-Regular" size="24.0" />
+         </font>
+      </Label>   </children>
+</AnchorPane>

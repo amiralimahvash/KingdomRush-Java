@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane fx:id="scean" prefHeight="600.0" prefWidth="1000.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.game.SettingPage">
+   <children>
+      <ImageView fitHeight="600.0" fitWidth="1000.0" layoutX="368.0" layoutY="212.0" pickOnBounds="true" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+         <image>
+            <Image url="@../../../images/First.png" />
+         </image>
+      </ImageView>
+      <Label layoutX="659.0" layoutY="51.0" text="SETTING">
+         <font>
+            <Font name="AdobeArabic-Bold" size="42.0" />
+         </font>
+      </Label>
+      <Label layoutX="188.0" layoutY="252.0" text="CHANGE PASSWORD">
+         <font>
+            <Font name="AdobeArabic-Bold" size="25.0" />
+         </font>
+      </Label>
+      <TextField fx:id="lastPassT" alignment="CENTER" layoutX="205.0" layoutY="300.0" promptText="LAST PASSWORD">
+         <font>
+            <Font name="AdobeArabic-Regular" size="15.0" />
+         </font>
+      </TextField>
+      <TextField fx:id="newPassT" alignment="CENTER" layoutX="205.0" layoutY="335.0" prefHeight="27.0" prefWidth="147.0" promptText="NEW PASSWORD">
+         <font>
+            <Font name="AdobeArabic-Regular" size="15.0" />
+         </font>
+      </TextField>
+      <ImageView fitHeight="57.0" fitWidth="131.0" layoutX="221.0" layoutY="383.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../images/kr4_map_1pc.png" />
+         </image>
+      </ImageView>
+      <Label fx:id="passMsgLabel" layoutX="150.0" layoutY="365.0" prefWidth="260.0" text="" textFill="RED" wrapText="true" />
+      <Label fx:id="changeBut" alignment="CENTER" layoutX="230.0" layoutY="392.0" onMouseClicked="#changePassWord" onMouseEntered="#changeEN" onMouseExited="#changeEX" prefHeight="38.0" prefWidth="99.0" text="CHANGE" textFill="WHITE">
+         <font>
+            <Font name="AdobeArabic-Bold" size="25.0" />
+         </font>
+      </Label>
+      <Label layoutX="213.0" layoutY="51.0" text="INFORMATION">
+         <font>
+            <Font name="AdobeArabic-Bold" size="25.0" />
+         </font>
+      </Label>
+      <Label layoutX="235.0" layoutY="112.0" text="USERNAME : ">
+         <font>
+            <Font name="AdobeArabic-Bold" size="25.0" />
+         </font>
+      </Label>
+      <Label layoutX="235.0" layoutY="146.0" text="DAIMONDS : ">
+         <font>
+            <Font name="AdobeArabic-Bold" size="25.0" />
+         </font>
+      </Label>
+      <Label layoutX="235.0" layoutY="176.0" text="LEVEL : ">
+         <font>
+            <Font name="AdobeArabic-Bold" size="25.0" />
+         </font>
+      </Label>
+      <ImageView fitHeight="115.0" fitWidth="99.0" layoutX="126.0" layoutY="112.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../images/settings-easter-egg.jpg" />
+         </image>
+      </ImageView>
+      <Label fx:id="usernameL" layoutX="352.0" layoutY="112.0">
+         <font>
+            <Font name="AdobeArabic-Bold" size="25.0" />
+         </font>
+      </Label>
+      <Label fx:id="daimondL" layoutX="352.0" layoutY="146.0">
+         <font>
+            <Font name="AdobeArabic-Bold" size="25.0" />
+         </font>
+      </Label>
+      <Label fx:id="lavelL" layoutX="305.0" layoutY="176.0">
+         <font>
+            <Font name="AdobeArabic-Bold" size="25.0" />
+         </font>
+      </Label>
+      <ImageView fitHeight="50.0" fitWidth="139.0" layoutX="94.0" layoutY="453.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../images/kr4_map_1pc.png" />
+         </image>
+      </ImageView>
+      <Label fx:id="backBut" alignment="CENTER" layoutX="102.0" layoutY="460.0" onMouseClicked="#goBack" onMouseEntered="#backEN" onMouseExited="#backEX" prefHeight="30.0" prefWidth="90.0" text="BACK" textFill="WHITE">
+         <font>
+            <Font name="AdobeArabic-Bold" size="31.0" />
+         </font>
+      </Label>
+      <ImageView fitHeight="150.0" fitWidth="200.0" layoutX="625.0" layoutY="139.0" onMouseClicked="#playSong" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../images/kr41_options_pc.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="musicImage" fitHeight="167.0" fitWidth="200.0" layoutX="620.0" layoutY="134.0" onMouseClicked="#pussSong" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../images/kr4_options_pc.png" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="50.0" fitWidth="134.0" layoutX="658.0" layoutY="373.0" pickOnBounds="true">
+         <image>
+            <Image url="@../../../images/kr4_map_1pc.png" />
+         </image>
+      </ImageView>
+      <Label fx:id="logOutBut" alignment="CENTER" layoutX="673.0" layoutY="379.0" onMouseClicked="#LogOut" onMouseEntered="#outEN" onMouseExited="#outEX" prefHeight="38.0" prefWidth="104.0" text="LOG OUT" textFill="WHITE">
+         <font>
+            <Font name="AdobeArabic-Bold" size="31.0" />
+         </font>
+      </Label>
+   </children>
+</AnchorPane>

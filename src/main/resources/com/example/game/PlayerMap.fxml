@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane fx:id="scean" prefHeight="600.0" prefWidth="1000.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.game.view.PlayerMap">
+   <children>
+      <ImageView fitHeight="604.0" fitWidth="1000.0" pickOnBounds="true">
+         <image>
+            <Image url="@../../../images/kr4_map_pc.png" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="57.0" fitWidth="153.0" layoutX="14.0" layoutY="14.0" pickOnBounds="true">
+         <image>
+            <Image url="@../../../images/kr4_map_1pc.png" />
+         </image>
+      </ImageView>
+      <Label fx:id="gemsLabel" alignment="CENTER" contentDisplay="CENTER" layoutX="29.0" layoutY="25.0" prefHeight="27.0" prefWidth="124.0" text="GEMS : 102" textAlignment="CENTER" textFill="WHITE">
+         <font>
+            <Font name="AdobeArabic-Regular" size="30.0" />
+         </font>
+      </Label>
+      <ImageView fitHeight="87.0" fitWidth="124.0" layoutX="29.0" layoutY="489.0" pickOnBounds="true">
+         <image>
+            <Image url="@../../../images/kr4_map_1pc.png" />
+         </image>
+      </ImageView>
+      <Label fx:id="settLabel" alignment="CENTER" contentDisplay="CENTER" layoutX="44.0" layoutY="501.0" onMouseClicked="#settingBut" onMouseEntered="#settEN" onMouseExited="#settEx" prefHeight="57.0" prefWidth="98.0" text="SETTING" textAlignment="CENTER" textFill="WHITE">
+         <font>
+            <Font name="AdobeArabic-Bold" size="30.0" />
+         </font>
+      </Label>
+      <ImageView fitHeight="87.0" fitWidth="124.0" layoutX="160.0" layoutY="489.0" pickOnBounds="true">
+         <image>
+            <Image url="@../../../images/kr4_map_1pc.png" />
+         </image>
+      </ImageView>
+      <Label fx:id="shopLabel" alignment="CENTER" contentDisplay="CENTER" layoutX="172.0" layoutY="503.0" onMouseClicked="#shopBut" onMouseEntered="#shopEN" onMouseExited="#shopEX" prefHeight="57.0" prefWidth="98.0" text="SHOP" textAlignment="CENTER" textFill="WHITE">
+         <font>
+            <Font name="AdobeArabic-Bold" size="30.0" />
+         </font>
+      </Label>
+      <ImageView fitHeight="51.0" fitWidth="50.0" layoutX="528.0" layoutY="439.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../images/loc.png" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="51.0" fitWidth="50.0" layoutX="788.0" layoutY="372.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../images/loc.png" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="51.0" fitWidth="50.0" layoutX="661.0" layoutY="213.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../images/loc.png" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="51.0" fitWidth="50.0" layoutX="509.0" layoutY="54.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../images/loc.png" />
+         </image>
+      </ImageView>
+      <Label fx:id="level1But" alignment="CENTER" layoutX="534.0" layoutY="438.0" onMouseClicked="#gotoLevel1" onMouseEntered="#b1EN" onMouseExited="#b1EX" prefHeight="51.0" prefWidth="38.0" style="-fx-background-radius: 90;" text="1" textFill="#f4f4f4">
+         <font>
+            <Font name="AdobeArabic-Regular" size="44.0" />
+         </font>
+      </Label>
+      <Label fx:id="level2But" alignment="CENTER" layoutX="794.0" layoutY="371.0" onMouseClicked="#gotoLevel2" onMouseEntered="#b2EN" onMouseExited="#b2EX" prefHeight="51.0" prefWidth="38.0" style="-fx-background-radius: 90;" text="2" textFill="#f4f4f4">
+         <font>
+            <Font name="AdobeArabic-Regular" size="44.0" />
+         </font>
+      </Label>
+      <Label fx:id="level3But" alignment="CENTER" layoutX="667.0" layoutY="212.0" onMouseClicked="#gotoLevel3" onMouseEntered="#b3EN" onMouseExited="#b3EX" prefHeight="51.0" prefWidth="38.0" style="-fx-background-radius: 90;" text="3" textFill="#f4f4f4">
+         <font>
+            <Font name="AdobeArabic-Regular" size="44.0" />
+         </font>
+      </Label>
+      <Label fx:id="level4But" alignment="CENTER" layoutX="515.0" layoutY="53.0" onMouseClicked="#gotoLevel4" onMouseEntered="#b4EN" onMouseExited="#b4EX" prefHeight="43.0" prefWidth="38.0" style="-fx-background-radius: 90;" text="4" textFill="#f4f4f4">
+         <font>
+            <Font name="AdobeArabic-Regular" size="44.0" />
+         </font>
+      </Label>
+   </children>
+</AnchorPane>
